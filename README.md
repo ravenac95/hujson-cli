@@ -13,7 +13,7 @@ Download the archive for your platform from the
 your `PATH`:
 
 ```sh
-tar -xzf hujson_v0.1.0_linux_amd64.tar.gz
+tar -xzf hujson_v0.1.1_linux_amd64.tar.gz
 sudo install -m 0755 hujson /usr/local/bin/hujson
 ```
 
@@ -65,7 +65,7 @@ To produce a release-style cross-compiled tarball for any target:
 ./scripts/build.sh <goos> <goarch> [version] [output-dir]
 
 ./scripts/build.sh linux amd64
-./scripts/build.sh darwin arm64 v0.1.0 dist
+./scripts/build.sh darwin arm64 v0.1.1 dist
 ```
 
 Output goes to `dist/` by default as
@@ -77,7 +77,7 @@ Releases are cut manually via the **Release** GitHub Actions workflow.
 
 1. Open the **Actions** tab and select the **Release** workflow.
 2. Click **Run workflow** and provide:
-   - **release_tag** — the tag to publish under (e.g. `v0.1.0`).
+   - **release_tag** — the tag to publish under (e.g. `v0.1.1`).
    - **draft / prerelease** — optional flags.
 3. The workflow runs tests, builds for all four target platforms, and
    publishes a GitHub release with the resulting archives and checksums.
